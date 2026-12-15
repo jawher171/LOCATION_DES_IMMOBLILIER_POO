@@ -1,0 +1,10 @@
+# Dossiers de compilation
+bin/
+out/
+
+# Fichiers Java compilés
+*.class
+
+# Fichiers système
+.DS_Store
+Thumbs.db

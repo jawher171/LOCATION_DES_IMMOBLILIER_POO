@@ -1,0 +1,37 @@
+package state;
+
+import model.ActionRefuseeException;
+import model.ContratLocation;
+
+/** État final. */
+public class Expire implements EtatContratLocation {
+
+    private ActionRefuseeException refus(ContratLocation c) {
+        return new ActionRefuseeException("le contrat n°" + c.getId() + " est EXPIRE (état final).");
+    }
+
+    @Override
+    public void activer(ContratLocation c) {
+        throw refus(c);
+    }
+
+    @Override
+    public void expirer(ContratLocation c) {
+        throw refus(c);
+    }
+
+    @Override
+    public void resilier(ContratLocation c) {
+        throw refus(c);
+    }
+
+    @Override
+    public boolean autoriserPaiement() {
+        return false;
+    }
+
+    @Override
+    public String getNom() {
+        return "EXPIRE";
+    }
+}

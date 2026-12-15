@@ -1,0 +1,25 @@
+# Scénario de la section 7 de la fiche (numéros adaptés aux données de démonstration)
+connexion karim@immo.tn karim123
+publier-vente 7 350000
+connexion sara@immo.tn sara123
+rechercher vente Hammamet 200000 400000 villa
+demander 4
+connexion karim@immo.tn karim123
+accepter 1
+accepter 1
+connexion sara@immo.tn sara123
+creer-contrat 1 cryptomonnaie
+payer 1
+payer 1
+rechercher location Sousse 300 900 appartement
+demander 3
+connexion karim@immo.tn karim123
+accepter 2
+connexion sara@immo.tn sara123
+creer-contrat 2 2026-12-01 2027-11-30 bancaire charges:50 parking:30
+payer 2
+activer 2
+payer 2
+payer 2 especes
+notifications
+quitter
