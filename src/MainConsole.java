@@ -1,3 +1,5 @@
+import builder.BienImmobilier;
+import factorymethod.Demande;
 import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
 import java.util.LinkedHashMap;
@@ -5,11 +7,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 import model.ActionRefuseeException;
+import model.Administrateur;
 import model.Annonce;
-import model.BienImmobilier;
-import model.Contrat;
+import model.Client;
 import model.CriteresRecherche;
-import model.Demande;
 import model.Format;
 import model.Paiement;
 import model.Role;
@@ -23,6 +24,7 @@ import service.BienService;
 import service.Contexte;
 import service.DonneesDemo;
 import service.TransactionService;
+import templatemethod.Contrat;
 
 /**
  * Point d'entrée console. Ne contient AUCUNE règle métier : il lit une commande,

@@ -1,5 +1,7 @@
 package service;
 
+import factorymethod.Demande;
+import factorymethod.DemandeLocation;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
@@ -7,15 +9,9 @@ import java.util.Map;
 import model.ActionRefuseeException;
 import model.Annonce;
 import model.Client;
-import model.Contrat;
-import model.ContratLocation;
-import model.ContratVente;
-import model.Demande;
-import model.DemandeLocation;
 import model.Paiement;
 import model.Proprietaire;
 import model.StatutPaiement;
-import model.TypeEvenement;
 import model.Utilisateur;
 import observer.NotifClient;
 import observer.NotifProprietaire;
@@ -24,6 +20,9 @@ import repository.ContratRepository;
 import repository.DemandeRepository;
 import repository.PaiementRepository;
 import strategy.PaymentStrategy;
+import templatemethod.Contrat;
+import templatemethod.ContratLocation;
+import templatemethod.ContratVente;
 
 /**
  * Point d'entrée des demandes, contrats et paiements.
@@ -52,11 +51,11 @@ public class TransactionService {
         Client client = ControleAcces.exigerClient(u);
         Annonce annonce = trouverAnnonce(idAnnonce);
         Demande demande = client.envoyerDemande(annonce);
-        // Observer : on abonne les deux parties, puis la demande diffuse l'événement.
-        demande.ajouterListener(new NotifProprietaire(annonce.getProprietaire()));
-        demande.ajouterListener(new NotifClient(client));
+        // Observer : on abonne les deux parties, puis la demande publie NOUVELLE_DEMANDE.
+        demande.abonner(new NotifProprietaire(annonce.getProprietaire()));
+        demande.abonner(new NotifClient(client));
         demandes.ajouter(demande);
-        demande.notifierListeners(TypeEvenement.NOUVELLE_DEMANDE);
+        demande.envoyer();
         return demande;
     }
 

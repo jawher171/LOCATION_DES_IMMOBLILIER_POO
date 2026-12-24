@@ -1,5 +1,8 @@
 package model;
 
+import builder.BienImmobilier;
+import factorymethod.DemandeLocation;
+
 public class AnnonceLocation extends Annonce {
 
     private final double loyerMensuel;

@@ -1,5 +1,7 @@
 package ui;
 
+import factorymethod.Demande;
+import factorymethod.DemandeLocation;
 import java.awt.BorderLayout;
 import java.awt.GridLayout;
 import java.time.LocalDate;
@@ -12,12 +14,10 @@ import javax.swing.JComboBox;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JTextField;
-import model.Contrat;
-import model.Demande;
-import model.DemandeLocation;
 import model.Format;
 import model.Utilisateur;
 import service.Contexte;
+import templatemethod.Contrat;
 
 /**
  * Client : création d'un contrat à partir d'une demande acceptée.

@@ -1,7 +1,9 @@
 package model;
 
-import factory.BienFactory;
+import builder.BienImmobilier;
+import factorymethod.Demande;
 import java.util.Map;
+import staticfactory.BienFactory;
 
 /**
  * Le propriétaire ne gère que ses propres biens (RG-02) : chaque méthode

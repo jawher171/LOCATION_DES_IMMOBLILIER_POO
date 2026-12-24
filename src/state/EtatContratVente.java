@@ -1,6 +1,6 @@
 package state;
 
-import model.ContratVente;
+import templatemethod.ContratVente;
 
 /** Pattern State (contrat de vente). */
 public interface EtatContratVente {

@@ -2,7 +2,7 @@ package state;
 
 import java.time.LocalDate;
 import model.ActionRefuseeException;
-import model.ContratLocation;
+import templatemethod.ContratLocation;
 
 public class Actif implements EtatContratLocation {
 

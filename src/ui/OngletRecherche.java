@@ -1,5 +1,6 @@
 package ui;
 
+import factorymethod.Demande;
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 import javax.swing.JButton;
@@ -9,7 +10,6 @@ import javax.swing.JPanel;
 import javax.swing.JTextField;
 import model.Annonce;
 import model.CriteresRecherche;
-import model.Demande;
 import model.Format;
 import model.TypeBien;
 import model.TypeOffre;

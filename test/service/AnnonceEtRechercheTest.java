@@ -4,11 +4,11 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import factorymethod.Demande;
 import java.util.List;
 import model.ActionRefuseeException;
 import model.Annonce;
 import model.CriteresRecherche;
-import model.Demande;
 import model.TypeBien;
 import model.TypeOffre;
 import org.junit.jupiter.api.Test;

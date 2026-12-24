@@ -1,8 +1,8 @@
 package strategy;
 
 import java.util.UUID;
-import model.Contrat;
 import model.Paiement;
+import templatemethod.Contrat;
 
 /** Cryptomonnaie : la transaction est simulée puis confirmée. */
 public class CryptoPayment implements PaymentStrategy {

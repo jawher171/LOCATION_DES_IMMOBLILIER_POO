@@ -1,6 +1,7 @@
 package model;
 
 import java.time.LocalDate;
+import templatemethod.Contrat;
 
 /** Un paiement simulé. Son statut est une simple énumération (fiche 4.1). */
 public class Paiement implements Identifiable {
@@ -31,8 +32,8 @@ public class Paiement implements Identifiable {
         this.infosSpecifiques = infosSpecifiques;
     }
 
-    /** Visibilité paquetage : on ne confirme qu'en passant par Contrat.confirmerPaiement(). */
-    void confirmer() {
+    /** public car Contrat est dans le paquetage templatemethod ; on ne confirme qu'en passant par Contrat.confirmerPaiement(). */
+    public void confirmer() {
         verifierEnAttente();
         statut = StatutPaiement.CONFIRME;
     }

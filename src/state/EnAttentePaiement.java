@@ -1,12 +1,11 @@
 package state;
 
 import model.ActionRefuseeException;
-import model.ContratVente;
-import model.TypeEvenement;
+import templatemethod.ContratVente;
 
 public class EnAttentePaiement implements EtatContratVente {
 
-    /** Garde : le paiement du prix est confirmé. Effets : annonce Cloturee, les deux parties notifiées. */
+    /** Garde : le paiement du prix est confirmé. Effets : annonce Cloturee (ContratVente publie ensuite VENTE_CONCLUE). */
     @Override
     public void conclure(ContratVente c) {
         if (!c.prixPaye()) {
@@ -14,7 +13,6 @@ public class EnAttentePaiement implements EtatContratVente {
         }
         c.getAnnonce().cloturer();
         c.setEtat(new Conclue());
-        c.getDemande().notifierListeners(TypeEvenement.VENTE_CONCLUE);
     }
 
     /** Annulation avant le paiement : l'annonce repasse à Publiee. */

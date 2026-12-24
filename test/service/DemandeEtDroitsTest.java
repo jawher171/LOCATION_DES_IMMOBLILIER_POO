@@ -5,12 +5,12 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import factorymethod.Demande;
+import factorymethod.OffreAchat;
 import java.time.LocalDate;
 import java.util.Map;
 import model.ActionRefuseeException;
 import model.Annonce;
-import model.Demande;
-import model.OffreAchat;
 import org.junit.jupiter.api.Test;
 
 /** Demandes (State + Observer) et contrôle des droits (RG-01, RG-04, RG-07). */

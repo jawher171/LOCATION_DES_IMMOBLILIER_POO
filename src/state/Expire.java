@@ -1,7 +1,7 @@
 package state;
 
 import model.ActionRefuseeException;
-import model.ContratLocation;
+import templatemethod.ContratLocation;
 
 /** État final. */
 public class Expire implements EtatContratLocation {

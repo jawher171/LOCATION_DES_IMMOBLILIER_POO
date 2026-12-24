@@ -1,7 +1,7 @@
 package repository;
 
+import factorymethod.Demande;
 import java.util.List;
-import model.Demande;
 
 public interface DemandeRepository extends Repository<Demande> {
 

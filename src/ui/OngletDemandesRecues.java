@@ -1,6 +1,6 @@
 package ui;
 
-import model.Demande;
+import factorymethod.Demande;
 import model.Format;
 import model.Utilisateur;
 import service.Contexte;

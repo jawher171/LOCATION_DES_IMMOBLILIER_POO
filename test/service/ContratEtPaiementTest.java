@@ -4,18 +4,18 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import factorymethod.Demande;
 import java.time.LocalDate;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import model.ActionRefuseeException;
-import model.Contrat;
-import model.ContratLocation;
-import model.ContratVente;
-import model.Demande;
 import model.Paiement;
 import model.StatutPaiement;
 import org.junit.jupiter.api.Test;
 import strategy.PaymentStrategy;
+import templatemethod.Contrat;
+import templatemethod.ContratLocation;
+import templatemethod.ContratVente;
 
 /** Contrats (State, Template Method, Decorator) et paiements (Strategy). */
 class ContratEtPaiementTest {

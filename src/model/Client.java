@@ -1,5 +1,7 @@
 package model;
 
+import factorymethod.Demande;
+
 public class Client extends Utilisateur {
 
     public Client(String nom, String prenom, String email, String motDePasse) {

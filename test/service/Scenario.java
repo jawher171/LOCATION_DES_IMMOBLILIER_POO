@@ -1,17 +1,17 @@
 package service;
 
+import builder.BienImmobilier;
+import factorymethod.Demande;
 import java.time.LocalDate;
 import java.util.Map;
 import model.Annonce;
 import model.AnnonceLocation;
 import model.AnnonceVente;
-import model.BienImmobilier;
-import model.ContratLocation;
-import model.ContratVente;
-import model.Demande;
 import model.Role;
 import model.TypeBien;
 import model.Utilisateur;
+import templatemethod.ContratLocation;
+import templatemethod.ContratVente;
 
 /**
  * Jeu de données minimal, recréé pour CHAQUE test (aucun état partagé entre tests).

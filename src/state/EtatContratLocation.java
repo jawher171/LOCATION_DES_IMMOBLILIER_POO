@@ -1,6 +1,6 @@
 package state;
 
-import model.ContratLocation;
+import templatemethod.ContratLocation;
 
 /** Pattern State (contrat de location). */
 public interface EtatContratLocation {

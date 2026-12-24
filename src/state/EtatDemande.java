@@ -1,6 +1,6 @@
 package state;
 
-import model.Demande;
+import factorymethod.Demande;
 
 /** Pattern State (demande de location ou offre d'achat). */
 public interface EtatDemande {

@@ -1,7 +1,7 @@
 package state;
 
+import factorymethod.Demande;
 import model.ActionRefuseeException;
-import model.Demande;
 
 /** État final. */
 public class Refusee implements EtatDemande {

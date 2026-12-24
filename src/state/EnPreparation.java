@@ -1,7 +1,7 @@
 package state;
 
 import model.ActionRefuseeException;
-import model.ContratLocation;
+import templatemethod.ContratLocation;
 
 public class EnPreparation implements EtatContratLocation {
 

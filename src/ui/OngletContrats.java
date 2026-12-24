@@ -8,12 +8,12 @@ import javax.swing.JComboBox;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JSplitPane;
-import model.Contrat;
-import model.ContratLocation;
 import model.Format;
 import model.Paiement;
 import model.Utilisateur;
 import service.Contexte;
+import templatemethod.Contrat;
+import templatemethod.ContratLocation;
 
 /**
  * Contrats et paiements, pour le client (vueClient = true) ou le propriétaire (false).

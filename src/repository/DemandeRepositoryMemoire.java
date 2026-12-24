@@ -1,7 +1,7 @@
 package repository;
 
+import factorymethod.Demande;
 import java.util.List;
-import model.Demande;
 
 public class DemandeRepositoryMemoire extends RepositoryMemoire<Demande> implements DemandeRepository {
 

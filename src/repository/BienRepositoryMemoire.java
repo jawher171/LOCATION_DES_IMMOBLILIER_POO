@@ -1,7 +1,7 @@
 package repository;
 
+import builder.BienImmobilier;
 import java.util.List;
-import model.BienImmobilier;
 
 public class BienRepositoryMemoire extends RepositoryMemoire<BienImmobilier> implements BienRepository {
 

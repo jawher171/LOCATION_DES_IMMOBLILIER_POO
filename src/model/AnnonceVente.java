@@ -1,5 +1,8 @@
 package model;
 
+import builder.BienImmobilier;
+import factorymethod.OffreAchat;
+
 public class AnnonceVente extends Annonce {
 
     private final double prixVente;

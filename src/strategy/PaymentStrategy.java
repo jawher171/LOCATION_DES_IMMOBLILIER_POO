@@ -1,9 +1,9 @@
 package strategy;
 
 import model.ActionRefuseeException;
-import model.Contrat;
 import model.Format;
 import model.Paiement;
+import templatemethod.Contrat;
 
 /**
  * Pattern Strategy : chaque mode de paiement a sa propre logique derrière cette interface.

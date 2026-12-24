@@ -11,7 +11,7 @@ import service.Contexte;
  * Branchements : BienService.mesBiens, ajouterBien (via DialogueAjoutBien),
  * publierLocation / publierVente (RG-02, RG-05, RG-06, RG-10), supprimerBien.
  */
-public class OngletMesBiens extends OngletTableau<model.BienImmobilier> {
+public class OngletMesBiens extends OngletTableau<builder.BienImmobilier> {
 
     private static final long serialVersionUID = 1L;
 

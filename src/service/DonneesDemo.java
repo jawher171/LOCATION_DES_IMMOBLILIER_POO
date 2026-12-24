@@ -1,8 +1,8 @@
 package service;
 
+import builder.BienImmobilier;
 import java.util.HashMap;
 import java.util.Map;
-import model.BienImmobilier;
 import model.Role;
 import model.TypeBien;
 import model.Utilisateur;

@@ -1,7 +1,7 @@
 package strategy;
 
-import model.Contrat;
 import model.Paiement;
+import templatemethod.Contrat;
 
 /** Virement simulé : validé par sa référence bancaire. */
 public class BankPayment implements PaymentStrategy {

@@ -1,5 +1,6 @@
 package ui;
 
+import builder.BienImmobilier;
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 import java.awt.GridLayout;
@@ -15,7 +16,6 @@ import javax.swing.JDialog;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
 import javax.swing.JTextField;
-import model.BienImmobilier;
 import model.TypeBien;
 import model.Utilisateur;
 import service.Contexte;

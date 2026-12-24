@@ -1,7 +1,7 @@
 package state;
 
 import model.ActionRefuseeException;
-import model.ContratVente;
+import templatemethod.ContratVente;
 
 /** État final. */
 public class Annulee implements EtatContratVente {

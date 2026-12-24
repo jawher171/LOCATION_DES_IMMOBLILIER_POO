@@ -1,20 +1,20 @@
 package service;
 
+import builder.BienImmobilier;
 import java.util.List;
 import java.util.Map;
 import model.ActionRefuseeException;
 import model.Annonce;
 import model.AnnonceLocation;
 import model.AnnonceVente;
-import model.BienImmobilier;
-import model.Contrat;
-import model.ContratLocation;
 import model.Proprietaire;
 import model.TypeBien;
 import model.Utilisateur;
 import repository.AnnonceRepository;
 import repository.BienRepository;
 import repository.ContratRepository;
+import templatemethod.Contrat;
+import templatemethod.ContratLocation;
 
 /**
  * Ajouté au diagramme (point A.2 validé) : biens et annonces d'un propriétaire,

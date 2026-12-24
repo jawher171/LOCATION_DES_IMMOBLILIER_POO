@@ -1,5 +1,7 @@
 package model;
 
+import builder.BienImmobilier;
+import factorymethod.Demande;
 import java.time.LocalDate;
 import state.EtatAnnonce;
 import state.Publiee;

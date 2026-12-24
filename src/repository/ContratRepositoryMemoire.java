@@ -1,7 +1,7 @@
 package repository;
 
 import java.util.List;
-import model.Contrat;
+import templatemethod.Contrat;
 
 public class ContratRepositoryMemoire extends RepositoryMemoire<Contrat> implements ContratRepository {
 

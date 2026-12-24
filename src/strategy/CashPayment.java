@@ -1,7 +1,7 @@
 package strategy;
 
-import model.Contrat;
 import model.Paiement;
+import templatemethod.Contrat;
 
 /** Espèces : le paiement reste EN_ATTENTE jusqu'à la confirmation du propriétaire. */
 public class CashPayment implements PaymentStrategy {
